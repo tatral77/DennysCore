@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\172.16.15.9\\Applications\\masood\\Project\\EmployeeManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBE1B26A-62BE-4262-834B-4DF4AEB7845E}|EMSCore\\EMSCore.csproj|\\\\172.16.15.9\\applications\\masood\\project\\employeemanagementsystem\\emscore\\dtos\\employeejobdtos\\baseemployeejobdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaseEmployeeJobDto.cs",
+              "DocumentMoniker": "\\\\172.16.15.9\\Applications\\masood\\Project\\EmployeeManagementSystem\\EMSCore\\Dtos\\EmployeeJobDtos\\BaseEmployeeJobDto.cs",
+              "RelativeDocumentMoniker": "EMSCore\\Dtos\\EmployeeJobDtos\\BaseEmployeeJobDto.cs",
+              "ToolTip": "\\\\172.16.15.9\\Applications\\masood\\Project\\EmployeeManagementSystem\\EMSCore\\Dtos\\EmployeeJobDtos\\BaseEmployeeJobDto.cs",
+              "RelativeToolTip": "EMSCore\\Dtos\\EmployeeJobDtos\\BaseEmployeeJobDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T09:22:12.892Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

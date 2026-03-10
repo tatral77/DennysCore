@@ -1,0 +1,11 @@
+H:\EWX\Project\SchoolManagementSystem\SMSData\bin\Debug\net8.0\SMSData.deps.json
+H:\EWX\Project\SchoolManagementSystem\SMSData\bin\Debug\net8.0\SMSData.dll
+H:\EWX\Project\SchoolManagementSystem\SMSData\bin\Debug\net8.0\SMSData.pdb
+H:\EWX\Project\SchoolManagementSystem\SMSData\obj\Debug\net8.0\SMSData.GeneratedMSBuildEditorConfig.editorconfig
+H:\EWX\Project\SchoolManagementSystem\SMSData\obj\Debug\net8.0\SMSData.AssemblyInfoInputs.cache
+H:\EWX\Project\SchoolManagementSystem\SMSData\obj\Debug\net8.0\SMSData.AssemblyInfo.cs
+H:\EWX\Project\SchoolManagementSystem\SMSData\obj\Debug\net8.0\SMSData.csproj.CoreCompileInputs.cache
+H:\EWX\Project\SchoolManagementSystem\SMSData\obj\Debug\net8.0\SMSData.dll
+H:\EWX\Project\SchoolManagementSystem\SMSData\obj\Debug\net8.0\refint\SMSData.dll
+H:\EWX\Project\SchoolManagementSystem\SMSData\obj\Debug\net8.0\SMSData.pdb
+H:\EWX\Project\SchoolManagementSystem\SMSData\obj\Debug\net8.0\ref\SMSData.dll

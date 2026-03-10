@@ -1,0 +1,14 @@
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\bin\Debug\net8.0\EMSData.deps.json
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\bin\Debug\net8.0\EMSData.runtimeconfig.json
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\bin\Debug\net8.0\EMSData.dll
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\bin\Debug\net8.0\EMSData.pdb
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\obj\Debug\net8.0\EMSData.csproj.AssemblyReference.cache
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\obj\Debug\net8.0\EMSData.GeneratedMSBuildEditorConfig.editorconfig
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\obj\Debug\net8.0\EMSData.AssemblyInfoInputs.cache
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\obj\Debug\net8.0\EMSData.AssemblyInfo.cs
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\obj\Debug\net8.0\EMSData.csproj.CoreCompileInputs.cache
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\obj\Debug\net8.0\EMSData.dll
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\obj\Debug\net8.0\refint\EMSData.dll
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\obj\Debug\net8.0\EMSData.pdb
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\obj\Debug\net8.0\EMSData.genruntimeconfig.cache
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSData\obj\Debug\net8.0\ref\EMSData.dll

@@ -1,0 +1,5 @@
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSCore\obj\Debug\net8.0\EMSCore.csproj.AssemblyReference.cache
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSCore\obj\Debug\net8.0\EMSCore.GeneratedMSBuildEditorConfig.editorconfig
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSCore\obj\Debug\net8.0\EMSCore.AssemblyInfoInputs.cache
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSCore\obj\Debug\net8.0\EMSCore.AssemblyInfo.cs
+\\172.16.15.9\Applications\masood\Project\EmployeeManagementSystem\EMSCore\obj\Debug\net8.0\EMSCore.csproj.CoreCompileInputs.cache

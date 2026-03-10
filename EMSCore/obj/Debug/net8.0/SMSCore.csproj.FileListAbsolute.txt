@@ -1,0 +1,11 @@
+H:\EWX\Project\SchoolManagementSystem\SMSCore\bin\Debug\net8.0\SMSCore.deps.json
+H:\EWX\Project\SchoolManagementSystem\SMSCore\bin\Debug\net8.0\SMSCore.dll
+H:\EWX\Project\SchoolManagementSystem\SMSCore\bin\Debug\net8.0\SMSCore.pdb
+H:\EWX\Project\SchoolManagementSystem\SMSCore\obj\Debug\net8.0\SMSCore.GeneratedMSBuildEditorConfig.editorconfig
+H:\EWX\Project\SchoolManagementSystem\SMSCore\obj\Debug\net8.0\SMSCore.AssemblyInfoInputs.cache
+H:\EWX\Project\SchoolManagementSystem\SMSCore\obj\Debug\net8.0\SMSCore.AssemblyInfo.cs
+H:\EWX\Project\SchoolManagementSystem\SMSCore\obj\Debug\net8.0\SMSCore.csproj.CoreCompileInputs.cache
+H:\EWX\Project\SchoolManagementSystem\SMSCore\obj\Debug\net8.0\SMSCore.dll
+H:\EWX\Project\SchoolManagementSystem\SMSCore\obj\Debug\net8.0\refint\SMSCore.dll
+H:\EWX\Project\SchoolManagementSystem\SMSCore\obj\Debug\net8.0\SMSCore.pdb
+H:\EWX\Project\SchoolManagementSystem\SMSCore\obj\Debug\net8.0\ref\SMSCore.dll
